@@ -1,0 +1,6 @@
+# CPAL data files never go in the repository
+raw/
+standard/
+
+__pycache__/
+*.pyc
